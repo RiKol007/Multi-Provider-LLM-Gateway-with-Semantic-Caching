@@ -78,8 +78,8 @@ Verified behaviour:
 ## Getting started
 
 ```bash
-git clone https://github.com/RiKol007/Unified-LLM-Gateway.git
-cd Unified-LLM-Gateway
+git clone https://github.com/RiKol007/Multi-Provider-LLM-Gateway-with-Semantic-Caching.git
+cd Multi-Provider-LLM-Gateway-with-Semantic-Caching
 
 python -m venv venv
 venv\Scripts\activate            # Windows
